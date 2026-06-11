@@ -1,0 +1,46 @@
+-> Passo 1: Definição da intenção
+Quero que a IA analise feedbacks de clientes sobre serviços bancários digitais, incluindo aplicativo, Pix, cartão de crédito e atendimento online, com o objetivo de identificar padrões de comportamento, principais reclamações, pontos positivos e oportunidades de melhoria nos serviços prestados.
+O resultado será utilizado por equipes de experiência do cliente e atendimento, com a finalidade de apoiar a tomada de decisões estratégicas e aprimorar a qualidade dos serviços oferecidos.
+A entrega deve conter um resumo estruturado da análise, destacando os principais temas identificados, problemas recorrentes, pontos positivos e recomendações acionáveis.
+O resultado será considerado satisfatório se apresentar clareza, organização lógica, objetividade e utilidade prática para suporte à melhoria contínua dos serviços.
+
+ -> Passo 2: Contexto e restrições
+Contexto: Os dados analisados correspondem a feedbacks de clientes relacionados ao uso de canais digitais bancários, como aplicativo mobile, transferências via Pix, cartão de crédito e atendimento online.
+Dados disponíveis: A base contém informações como data do feedback, canal de atendimento, texto do comentário, produto ou serviço mencionado e, quando disponível, a avaliação do cliente.
+Critérios de análise: A IA deve categorizar os feedbacks considerando os seguintes aspectos: tema principal, sentimento do cliente (positivo, negativo ou neutro) e grau de urgência ou impacto na experiência do usuário.
+Cuidados e restrições:
+
+Utilizar exclusivamente os dados fornecidos como base de análise
+Não gerar informações, hipóteses ou conclusões que não estejam fundamentadas nos dados
+Evitar qualquer exposição de dados pessoais ou sensíveis dos clientes
+Indicar claramente possíveis limitações quando os dados forem insuficientes
+Adotar linguagem objetiva, clara e adequada ao contexto corporativo
+
+
+ -> Passo 3: Prompt final consolidado
+Atue como um analista de dados especializado em experiência do cliente no setor bancário.
+Sua tarefa é analisar feedbacks de clientes relacionados a serviços bancários digitais, como aplicativo, Pix, cartão de crédito e atendimento online, com o objetivo de identificar padrões relevantes, principais problemas relatados, pontos positivos e oportunidades de melhoria.
+Contexto: A análise será utilizada por equipes de atendimento e experiência do cliente, com foco em melhorar a qualidade dos serviços e reduzir pontos de atrito na jornada do usuário, apoiando decisões estratégicas baseadas em dados.
+Dados disponíveis: Os dados incluem comentários dos clientes, data do registro, canal de atendimento, produto ou serviço mencionado e avaliação do cliente (quando disponível).
+Instruções de análise:
+
+Classificar os feedbacks por tema, sentimento e nível de urgência
+Identificar padrões recorrentes, principais problemas e elogios
+Destacar evidências a partir dos próprios comentários analisados
+Apontar oportunidades de melhoria com base nos dados
+Sugerir ações práticas que possam ser implementadas pelas equipes responsáveis
+
+Formato da resposta:
+
+Apresentar um resumo executivo da análise
+Listar os principais problemas identificados
+Destacar pontos positivos observados
+Apresentar recomendações práticas de melhoria
+
+Restrições:
+
+Utilizar exclusivamente os dados fornecidos
+Não inventar informações, números ou conclusões
+Não expor dados pessoais ou sensíveis
+Indicar limitações quando houver falta de dados
+Utilizar linguagem clara, objetiva e voltada ao ambiente corporativo
